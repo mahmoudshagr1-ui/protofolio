@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Shagr | UI/UX Designer & Flutter Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass { background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-[#070B14] text-slate-200 antialiased selection:bg-cyan-400 selection:text-slate-950 relative overflow-x-hidden">
+
+    <!-- Background Glow Effects -->
+    <div class="fixed top-0 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+    <div class="fixed bottom-0 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-extrabold text-white tracking-tight">
+                Mahmoud <span class="text-cyan-400">Shagr</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#process" class="hover:text-white transition">Workflow</a>
+                <a href="#skills" class="hover:text-white transition">Expertise</a>
+                <a href="#cv" class="hover:text-white transition">CV / Resume</a>
+                <a href="#projects" class="hover:text-white transition">Work</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+            <a href="./Mahmoud_Shagr_CV.pdf" target="_blank" class="px-5 py-2 text-sm font-semibold bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 rounded-full hover:opacity-90 transition">
+                Download CV
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-24 pb-16 px-6">
+        <div class="max-w-4xl text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 text-xs font-semibold tracking-wide text-cyan-300 uppercase bg-cyan-950/40 border border-cyan-500/30 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                From Planning & UI/UX to Production Code
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
+                I Plan, Design & Engineer <br class="hidden md:block" />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400">
+                    High-Impact Mobile Apps
+                </span>
+            </h1>
+            
+            <p class="text-lg md:text-2xl text-slate-300 font-medium mb-4">
+                Hi, I'm <span class="text-white font-bold">Mahmoud Shagr</span>
+            </p>
+            <p class="max-w-2xl mx-auto text-slate-400 mb-10 leading-relaxed">
+                Flutter Mobile App Developer • Software Engineer • UI/UX Designer • Planning Engineer. 
+                I bridge the gap between structured project planning, intuitive user-centered design, and clean scalable Flutter development.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#projects" class="px-8 py-3.5 bg-white text-slate-950 font-bold rounded-full hover:bg-slate-200 transition shadow-lg shadow-white/10">
+                    Explore My Work
+                </a>
+                <a href="./Mahmoud_Shagr_CV.pdf" target="_blank" download="Mahmoud_Shagr_CV.pdf" class="px-8 py-3.5 bg-slate-900/80 text-white font-semibold rounded-full border border-slate-700 hover:border-cyan-400 transition flex items-center justify-center gap-2">
+                    <span>📄</span> Download CV (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The 4-Step Process -->
+    <section id="process" class="py-20 px-6 border-y border-slate-900 bg-slate-950/40">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">How I Work</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mt-2">One Mind. Full Product Cycle.</h2>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800/80 relative">
+                    <span class="text-4xl font-extrabold text-slate-800 absolute top-4 right-5">01</span>
+                    <div class="text-emerald-400 font-bold text-sm mb-2">Planning Engineer</div>
+                    <h3 class="text-lg font-bold text-white mb-2">Plan & Strategize</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Defining scope, milestones, timelines, resource allocation, and risk mitigation before writing a single line of code.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800/80 relative">
+                    <span class="text-4xl font-extrabold text-slate-800 absolute top-4 right-5">02</span>
+                    <div class="text-purple-400 font-bold text-sm mb-2">UI/UX Designer</div>
+                    <h3 class="text-lg font-bold text-white mb-2">Research & Design</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Crafting user flows, wireframes, design systems, and interactive Figma prototypes focused on usability and aesthetics.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800/80 relative">
+                    <span class="text-4xl font-extrabold text-slate-800 absolute top-4 right-5">03</span>
+                    <div class="text-blue-400 font-bold text-sm mb-2">Software Engineer</div>
+                    <h3 class="text-lg font-bold text-white mb-2">Architect & Structure</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Applying Clean Architecture, SOLID principles, and scalable backend/API integrations for rock-solid foundations.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800/80 relative">
+                    <span class="text-4xl font-extrabold text-slate-800 absolute top-4 right-5">04</span>
+                    <div class="text-cyan-400 font-bold text-sm mb-2">Flutter Developer</div>
+                    <h3 class="text-lg font-bold text-white mb-2">Build & Launch</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Translating pixel-perfect designs into smooth 60fps cross-platform apps for both iOS and Android.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Bento Grid -->
+    <section id="skills" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-12">
+                <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Capabilities</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mt-2">Core Expertise</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Flutter & Mobile -->
+                <div class="p-8 rounded-3xl bg-slate-900/50 border border-slate-800 hover:border-cyan-500/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="p-2.5 rounded-xl bg-cyan-500/10 text-cyan-400 text-xl">📱</span>
+                        <h3 class="text-xl font-bold text-white">Flutter & Mobile Development</h3>
+                    </div>
+                    <p class="text-sm text-slate-400 mb-5">Building responsive, native-feeling cross-platform mobile applications.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-cyan-300">Flutter & Dart</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Bloc / Riverpod / Provider</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Firebase & REST APIs</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Custom Animations</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">App Store & Play Store</span>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design -->
+                <div class="p-8 rounded-3xl bg-slate-900/50 border border-slate-800 hover:border-purple-500/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="p-2.5 rounded-xl bg-purple-500/10 text-purple-400 text-xl">🎨</span>
+                        <h3 class="text-xl font-bold text-white">UI/UX Design</h3>
+                    </div>
+                    <p class="text-sm text-slate-400 mb-5">Designing intuitive, accessible, and visually compelling user experiences.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-purple-300">Figma</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Wireframing & Prototyping</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Design Systems</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">User Flows & Personas</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Mobile UI Guidelines</span>
+                    </div>
+                </div>
+
+                <!-- Software Engineering -->
+                <div class="p-8 rounded-3xl bg-slate-900/50 border border-slate-800 hover:border-blue-500/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 text-xl">⚙️</span>
+                        <h3 class="text-xl font-bold text-white">Software Engineering</h3>
+                    </div>
+                    <p class="text-sm text-slate-400 mb-5">Writing maintainable, testable, and scalable codebases.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-blue-300">Clean Architecture</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">OOP & SOLID</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Design Patterns</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Git & CI/CD</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Unit Testing</span>
+                    </div>
+                </div>
+
+                <!-- Planning Engineering -->
+                <div class="p-8 rounded-3xl bg-slate-900/50 border border-slate-800 hover:border-emerald-500/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 text-xl">📊</span>
+                        <h3 class="text-xl font-bold text-white">Planning Engineering</h3>
+                    </div>
+                    <p class="text-sm text-slate-400 mb-5">Delivering projects on schedule with optimal resource efficiency.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-emerald-300">Project Scheduling</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Time & Cost Control</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Risk Management</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">KPI Tracking</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-xs rounded-full text-slate-300">Agile / Primavera / MS Project</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive CV / Resume Section -->
+    <section id="cv" class="py-24 px-6 border-t border-slate-900 bg-slate-950/60">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Curriculum Vitae</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mt-2">Experience & Education</h2>
+                </div>
+                <a href="./Mahmoud_Shagr_CV.pdf" target="_blank" download="Mahmoud_Shagr_CV.pdf" class="inline-flex items-center gap-2 px-6 py-3 bg-cyan-500 text-slate-950 font-bold text-sm rounded-full hover:bg-cyan-400 transition">
+                    <span>⬇️</span> Download Full PDF CV
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Experience Column -->
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span> Work Experience
+                    </h3>
+                    <div class="space-y-6 border-l border-slate-800 pl-6">
+                        <!-- Role 1 -->
+                        <div class="relative">
+                            <span class="w-3 h-3 rounded-full bg-cyan-400 absolute -left-[31px] top-1.5 ring-4 ring-[#070B14]"></span>
+                            <span class="text-xs font-semibold text-cyan-400">[2024 – Present]</span>
+                            <h4 class="text-lg font-bold text-white mt-1">Flutter Developer & UI/UX Designer</h4>
+                            <p class="text-sm text-slate-400 font-medium">[Company Name / Freelance]</p>
+                            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                                Designing mobile interfaces in Figma and engineering scalable cross-platform Flutter applications using Clean Architecture and REST APIs.
+                            </p>
+                        </div>
+
+                        <!-- Role 2 -->
+                        <div class="relative">
+                            <span class="w-3 h-3 rounded-full bg-emerald-400 absolute -left-[31px] top-1.5 ring-4 ring-[#070B14]"></span>
+                            <span class="text-xs font-semibold text-emerald-400">[2022 – 2024]</span>
+                            <h4 class="text-lg font-bold text-white mt-1">Planning Engineer</h4>
+                            <p class="text-sm text-slate-400 font-medium">[Company Name]</p>
+                            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                                Managed project schedules, critical path analysis, progress tracking, KPIs, and resource allocation to ensure on-time delivery.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education & Certifications Column -->
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-purple-400"></span> Education & Certifications
+                    </h3>
+                    <div class="space-y-6 border-l border-slate-800 pl-6">
+                        <!-- Degree -->
+                        <div class="relative">
+                            <span class="w-3 h-3 rounded-full bg-purple-400 absolute -left-[31px] top-1.5 ring-4 ring-[#070B14]"></span>
+                            <span class="text-xs font-semibold text-purple-400">[Graduation Year]</span>
+                            <h4 class="text-lg font-bold text-white mt-1">B.Sc. in Engineering</h4>
+                            <p class="text-sm text-slate-400 font-medium">[Your University Name]</p>
+                            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                                Strong analytical and engineering problem-solving foundation.
+                            </p>
+                        </div>
+
+                        <!-- Certifications -->
+                        <div class="relative">
+                            <span class="w-3 h-3 rounded-full bg-blue-400 absolute -left-[31px] top-1.5 ring-4 ring-[#070B14]"></span>
+                            <span class="text-xs font-semibold text-blue-400">Certifications</span>
+                            <h4 class="text-lg font-bold text-white mt-1">Technical & Design Tracks</h4>
+                            <ul class="text-sm text-slate-400 mt-2 space-y-1.5">
+                                <li>• Complete Flutter & Dart Mobile Development</li>
+                                <li>• UI/UX Design & Prototyping with Figma</li>
+                                <li>• Software Engineering & Clean Architecture</li>
+                                <li>• Project Planning & Scheduling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="py-24 px-6 border-t border-slate-900">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-12">
+                <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Portfolio</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mt-2">Featured Work</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group rounded-3xl bg-slate-900/60 border border-slate-800 overflow-hidden flex flex-col hover:border-cyan-500/50 transition">
+                    <div class="h-48 bg-gradient-to-br from-cyan-900/40 via-slate-900 to-purple-900/30 flex items-center justify-center text-slate-400 text-sm">
+                        [App Mockup Image]
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold text-cyan-400 uppercase">UI/UX + Flutter App</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">[Mobile App Name]</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Designed the full UI/UX in Figma and developed the cross-platform app using Flutter & Clean Architecture.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 text-sm font-semibold">
+                            <a href="[GitHub Link]" class="text-cyan-400 hover:underline">GitHub →</a>
+                            <a href="[Figma/Behance Link]" class="text-purple-400 hover:underline">Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group rounded-3xl bg-slate-900/60 border border-slate-800 overflow-hidden flex flex-col hover:border-purple-500/50 transition">
+                    <div class="h-48 bg-gradient-to-br from-purple-900/40 via-slate-900 to-slate-900 flex items-center justify-center text-slate-400 text-sm">
+                        [Figma UI Showcase]
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold text-purple-400 uppercase">UI/UX Case Study</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">[UX Project Name]</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Complete UX research, user personas, wireframes, and interactive prototype solving [specific problem].
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 text-sm font-semibold">
+                            <a href="[Behance/Dribbble Link]" class="text-purple-400 hover:underline">View on Behance →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group rounded-3xl bg-slate-900/60 border border-slate-800 overflow-hidden flex flex-col hover:border-emerald-500/50 transition">
+                    <div class="h-48 bg-gradient-to-br from-emerald-900/40 via-slate-900 to-slate-900 flex items-center justify-center text-slate-400 text-sm">
+                        [Planning / Dashboard Visual]
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase">Planning & Engineering</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">[Planning / Productivity Tool]</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Managed project timelines, critical path scheduling, or built a tracking app optimizing team workflows.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 text-sm font-semibold">
+                            <a href="[Project Link]" class="text-emerald-400 hover:underline">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 border-t border-slate-900">
+        <div class="max-w-3xl mx-auto text-center p-10 md:p-14 rounded-3xl bg-gradient-to-b from-slate-900/80 to-slate-950 border border-slate-800">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Have a Project in Mind?</h2>
+            <p class="text-slate-400 mb-8 max-w-lg mx-auto">
+                Whether you need a structured plan, a sleek UI/UX design, or a production-ready Flutter app—let's build it together.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="mailto:[your.email@example.com]" class="px-6 py-3 bg-white text-slate-950 font-bold rounded-full hover:bg-slate-200 transition">
+                    Email Me
+                </a>
+                <a href="[LinkedIn URL]" target="_blank" class="px-6 py-3 bg-slate-900 text-white font-semibold rounded-full border border-slate-700 hover:border-cyan-400 transition">
+                    LinkedIn
+                </a>
+                <a href="[GitHub URL]" target="_blank" class="px-6 py-3 bg-slate-900 text-white font-semibold rounded-full border border-slate-700 hover:border-cyan-400 transition">
+                    GitHub
+                </a>
+                <a href="[Behance URL]" target="_blank" class="px-6 py-3 bg-slate-900 text-white font-semibold rounded-full border border-slate-700 hover:border-purple-400 transition">
+                    Behance
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-900 text-center text-sm text-slate-500">
+        Designed & Engineered by Mahmoud Shagr • © 2026
+    </footer>
+
+</body>
+</html>
